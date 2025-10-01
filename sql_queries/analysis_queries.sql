@@ -1,0 +1,4 @@
+-- Example questions:
+-- 1) Which category contributed the highest revenue?
+-- 2) Top 10 items by growth?
+-- 3) Month-over-month trend by region?

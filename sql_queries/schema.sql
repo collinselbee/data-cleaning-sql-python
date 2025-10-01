@@ -1,0 +1,1 @@
+-- Define your tables here, or export a cleaned CSV to SQLite/Postgres
